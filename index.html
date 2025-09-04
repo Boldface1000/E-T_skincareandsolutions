@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<title>E&amp;T Skincare and Solutions</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --deep-emerald: #122118;
+        --ivory: #f0f0e8;
+        --gold-accent: #daa520;
+      }
+      body {
+        font-family: 'Roboto', sans-serif;
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: 'Inter', sans-serif;
+      }
+    </style>
+</head>
+<body class="bg-[var(--deep-emerald)] text-[var(--ivory)]">
+<div class="flex flex-col min-h-screen">
+<header class="sticky top-0 z-10 bg-[var(--deep-emerald)]/80 backdrop-blur-sm">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between border-b border-[#264532] py-4">
+<a class="flex items-center gap-3" href="index.html">
+<div class="w-8 h-8 text-[var(--gold-accent)]">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h1 class="text-xl font-bold tracking-tight text-white">E&amp;T Skincare</h1>
+</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-[var(--gold-accent)] transition-colors" href="index.html">Home</a>
+<a class="text-sm font-medium hover:text-[var(--gold-accent)] transition-colors" href="shop.html">Shop</a>
+<a class="text-sm font-medium hover:text-[var(--gold-accent)] transition-colors" href="learn.html">Skin Quiz</a>
+<a class="text-sm font-medium hover:text-[var(--gold-accent)] transition-colors" href="about.html">About</a>
+<a class="text-sm font-medium hover:text-[var(--gold-accent)] transition-colors" href="contact.html">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="text-white hover:text-[var(--gold-accent)] transition-colors" onclick="location.href='product.html?search=true'">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+</svg>
+</button>
+<button class="text-white hover:text-[var(--gold-accent)] transition-colors" onclick="location.href='admin.html'">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"></path>
+</svg>
+</button>
+<button class="text-white hover:text-[var(--gold-accent)] transition-colors" onclick="location.href='cart.html'">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,160H40V56H216V200ZM176,88a48,48,0,0,1-96,0,8,8,0,0,1,16,0,32,32,0,0,0,64,0,8,8,0,0,1,16,0Z"></path>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<section class="relative min-h-[75vh] flex items-center justify-center text-center text-white bg-cover bg-center" style='background-image: linear-gradient(rgba(18, 33, 24, 0.7), rgba(18, 33, 24, 0.7)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuACGjpfps94F8J8L4ygXJMNkYIMWY6W4AGFqKBp3nxOAKGNu5uEYcN4Fd4-YXUfkbd4J6vsE0XfuNT3DK0ywjxMYXEtO-DT4I3INEK2fLluEFnhESIRUGC1EJiB2AN7dPtv9HZel6lglP3RvGvCVGb6PM2UjuXd9IinKmU2YcEcV_goAuXYbQDp49Gpud0fZnZQsdeVQjWsGDeozbQorUBkHFU0pXwUutjWm6F1wWeGQI3bI4Q7YXaqH4q9F7aE-bz1RNd_c0ICiaA");'>
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-3xl">
+<h1 class="text-4xl md:text-6xl font-extrabold leading-tight tracking-tight mb-4">Elevate Your Skincare Ritual</h1>
+<p class="text-lg md:text-xl text-ivory/90 mb-8">
+              Discover the transformative power of E&amp;T Skincare. Our meticulously crafted formulas blend nature's finest ingredients with cutting-edge science to deliver
+              radiant, healthy skin.
+            </p>
+<div class="flex flex-wrap justify-center gap-4">
+<button class="bg-[var(--gold-accent)] text-black font-bold py-3 px-8 rounded-full hover:bg-yellow-500 transition-colors shadow-lg">
+                Shop Now
+              </button>
+<button class="bg-transparent border-2 border-[var(--gold-accent)] text-[var(--gold-accent)] font-bold py-3 px-8 rounded-full hover:bg-[var(--gold-accent)] hover:text-black transition-colors">
+                Skin Quiz
+              </button>
+</div>
+</div>
+</section>
+<section class="py-16 sm:py-24">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-white">Featured Products</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="group">
+<div class="overflow-hidden rounded-lg mb-4">
+<img alt="Radiance Renewal Serum" class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZV2dZJECgRHIkank6sqIj9iTb-l8YU07wy6o3pJPZrHIa3MPTtF9t7uT-FX34gfqj1hcRCN9pER08WO10srzm-rb_77l5BmcTFQcfzm9r7R8NYwB_k-CSye-OBdjaVsdWqeTf3TdCF99oWjywrVCEeKhhpsR5IfHBe78dpFWMQ9T27emuS2MKSgIL2og9kH6izI764Y6qJHerlf2c5CwTyPVqoHLufxGcBisef9I0QkLif7RYBTTpvxhHd1-Yy5TBtsTPhGu1Irg"/>
+</div>
+<h3 class="text-lg font-semibold text-white">Radiance Renewal Serum</h3>
+<p class="text-sm text-ivory/80">A potent blend of antioxidants for a youthful glow.</p>
+<button class="mt-2 bg-[var(--gold-accent)] text-black font-bold py-2 px-4 rounded-full hover:bg-yellow-500 transition-colors add-to-cart-btn" data-product-id="2">
+  Add to Cart
+</button>
+</div>
+<div class="group">
+<div class="overflow-hidden rounded-lg mb-4">
+<img alt="Hydrating Elixir" class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUN2tCOaevAtfiTE-omP_bZScikRX5DHEVMGKoFWcWlkFRIIfpgc6t33b3T-PX7TSk6gDezNaGtgooARiMJnhNKkZISCB89lWDQAi1nQK2i6yLa8jtvIWp9do7ruCuxG04arSqyV1sLVxfGbOD384x-8EOeDg-0NWpzyRWA_3XHNht6n58VqLTQ-GAV3C-yXPtdgmed5r1pMl0gswEC45tcRWDGb0EaKuR51RQseHCG8L_2D9PGGwC3uNb889_Hv28oKrivVgyl8g"/>
+</div>
+<h3 class="text-lg font-semibold text-white">Hydrating Elixir</h3>
+<p class="text-sm text-ivory/80">Intense hydration for a supple, dewy complexion.</p>
+<button class="mt-2 bg-[var(--gold-accent)] text-black font-bold py-2 px-4 rounded-full hover:bg-yellow-500 transition-colors add-to-cart-btn" data-product-id="3">
+  Add to Cart
+</button>
+</div>
+<div class="group">
+<div class="overflow-hidden rounded-lg mb-4">
+<img alt="Purifying Clay Mask" class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3nesO9w72P55rMFgpeFRSfBCtg1YXxQI15bhVsrelPrOEEdkHWJ9JqW2z45CfRdc-TCKJDTUVTtwMsRvCRs064Zoeq3Kb0uTwqrjEYmH7yfQqDQr55SUxq8qGOe5RZj4hMUell6EBrwWqCk7PG3qHil9GhvAOVTGJeKywAKsDzOCHGXm4vx9OIF8X8KxLRSygpEmKaIYYCDKI6RjUZfggHkwOzqyku0L-Y8OzfzfjPFA4GF3SWGpUgFE5rd0e488sOx_DI2CAolE"/>
+</div>
+<h3 class="text-lg font-semibold text-white">Purifying Clay Mask</h3>
+<p class="text-sm text-ivory/80">Deep cleansing mask for a clear, balanced skin.</p>
+<button class="mt-2 bg-[var(--gold-accent)] text-black font-bold py-2 px-4 rounded-full hover:bg-yellow-500 transition-colors add-to-cart-btn" data-product-id="4">
+  Add to Cart
+</button>
+</div>
+<div class="group">
+<div class="overflow-hidden rounded-lg mb-4">
+<img alt="Nourishing Night Cream" class="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1iXjKU3-2GfNrBlgjw58ocPW924wmHH2q4w1E9hNMLIEyH_JvdzbTHbXcE10eJ1fn6Pb4sRYeyyUo8OsbyxkJCsbcIOFHURLQIuDJgPphRpZDSYJbMoWnswYh6uPvc1mQ6Yowvz1GsIGIx2SmcpF8hj2YH4Kp4c56EE5P6O4ID7k8Xph58087OEtwsovDpcke2pHFoOiW49CvqwMIk8CBugd1bn9AB75KBOhym8eZfML2HTi2wqqAuQ0Hcky3JDCRS3vg-DpLIcc"/>
+</div>
+<h3 class="text-lg font-semibold text-white">Nourishing Night Cream</h3>
+<p class="text-sm text-ivory/80">Rich, restorative cream for overnight rejuvenation.</p>
+<button class="mt-2 bg-[var(--gold-accent)] text-black font-bold py-2 px-4 rounded-full hover:bg-yellow-500 transition-colors add-to-cart-btn" data-product-id="5">
+  Add to Cart
+</button>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-[#1b3124] py-16 sm:py-24">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-3xl mx-auto">
+<h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">Experience the E&amp;T Difference</h2>
+<p class="text-lg text-ivory/90 mb-12">
+                Our products are crafted with care, combining the best of nature and science to deliver visible results.
+              </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="flex flex-col items-center text-center p-6 bg-[var(--deep-emerald)] rounded-lg shadow-lg">
+<div class="text-[var(--gold-accent)] mb-4" data-icon="Leaf" data-size="48px" data-weight="regular">
+<svg fill="currentColor" height="48" viewBox="0 0 256 256" width="48" xmlns="http://www.w3.org/2000/svg">
+<path d="M223.45,40.07a8,8,0,0,0-7.52-7.52C139.8,28.08,78.82,51,52.82,94a87.09,87.09,0,0,0-12.76,49c.57,15.92,5.21,32,13.79,47.85l-19.51,19.5a8,8,0,0,0,11.32,11.32l19.5-19.51C81,210.73,97.09,215.37,113,215.94q1.67.06,3.33.06A86.93,86.93,0,0,0,162,203.18C205,177.18,227.93,116.21,223.45,40.07ZM153.75,189.5c-22.75,13.78-49.68,14-76.71.77l88.63-88.62a8,8,0,0,0-11.32-11.32L65.73,179c-13.19-27-13-54,.77-76.71,22.09-36.47,74.6-56.44,141.31-54.06C210.2,114.89,190.22,167.41,153.75,189.5Z"></path>
+</svg>
+</div>
+<h3 class="text-xl font-semibold mb-2 text-white">Natural Ingredients</h3>
+<p class="text-ivory/80">Harnessing the power of nature's finest botanicals.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 bg-[var(--deep-emerald)] rounded-lg shadow-lg">
+<div class="text-[var(--gold-accent)] mb-4" data-icon="Flask" data-size="48px" data-weight="regular">
+<svg fill="currentColor" height="48" viewBox="0 0 256 256" width="48" xmlns="http://www.w3.org/2000/svg">
+<path d="M221.69,199.77,160,96.92V40h8a8,8,0,0,0,0-16H88a8,8,0,0,0,0,16h8V96.92L34.31,199.77A16,16,0,0,0,48,224H208a16,16,0,0,0,13.72-24.23ZM110.86,103.25A7.93,7.93,0,0,0,112,99.14V40h32V99.14a7.93,7.93,0,0,0,1.14,4.11L183.36,167c-12,2.37-29.07,1.37-51.75-10.11-15.91-8.05-31.05-12.32-45.22-12.81ZM48,208l28.54-47.58c14.25-1.74,30.31,1.85,47.82,10.72,19,9.61,35,12.88,48,12.88a69.89,69.89,0,0,0,19.55-2.7L208,208Z"></path>
+</svg>
+</div>
+<h3 class="text-xl font-semibold mb-2 text-white">Scientifically Formulated</h3>
+<p class="text-ivory/80">Backed by rigorous research and dermatological expertise.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 bg-[var(--deep-emerald)] rounded-lg shadow-lg">
+<div class="text-[var(--gold-accent)] mb-4" data-icon="PawPrint" data-size="48px" data-weight="regular">
+<svg fill="currentColor" height="48" viewBox="0 0 256 256" width="48" xmlns="http://www.w3.org/2000/svg">
+<path d="M212,80a28,28,0,1,0,28,28A28,28,0,0,0,212,80Zm0,40a12,12,0,1,1,12-12A12,12,0,0,1,212,120ZM72,108a28,28,0,1,0-28,28A28,28,0,0,0,72,108ZM44,120a12,12,0,1,1,12-12A12,12,0,0,1,44,120ZM92,88A28,28,0,1,0,64,60,28,28,0,0,0,92,88Zm0-40A12,12,0,1,1,80,60,12,12,0,0,1,92,48Zm72,40a28,28,0,1,0-28-28A28,28,0,0,0,164,88Zm0-40a12,12,0,1,1-12,12A12,12,0,0,1,164,48Zm23.12,100.86a35.3,35.3,0,0,1-16.87-21.14,44,44,0,0,0-84.5,0A35.25,35.25,0,0,1,69,148.82,40,40,0,0,0,88,224a39.48,39.48,0,0,0,15.52-3.13,64.09,64.09,0,0,1,48.87,0,40,40,0,0,0,34.73-72ZM168,208a24,24,0,0,1-9.45-1.93,80.14,80.14,0,0,0-61.19,0,24,24,0,0,1-20.71-43.26,51.22,51.22,0,0,0,24.46-30.67,28,28,0,0,1,53.78,0,51.27,51.27,0,0,0,24.53,30.71A24,24,0,0,1,168,208Z"></path>
+</svg>
+</div>
+<h3 class="text-xl font-semibold mb-2 text-white">Cruelty-Free</h3>
+<p class="text-ivory/80">Committed to ethical and compassionate skincare.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 bg-[var(--deep-emerald)] rounded-lg shadow-lg">
+<div class="text-[var(--gold-accent)] mb-4" data-icon="Recycle" data-size="48px" data-weight="regular">
+<svg fill="currentColor" height="48" viewBox="0 0 16 16" width="48" xmlns="http://www.w3.org/2000/svg"><path d="M9.302 1.256a1.5 1.5 0 0 0-2.604 0L.16 10.2a.5.5 0 0 0 .434.748H5.5a.5.5 0 0 1 .5.5v2a.5.5 0 0 0 .5.5h2a.5.5 0 0 0 .5-.5v-2a.5.5 0 0 1 .5-.5h4.906a.5.5 0 0 0 .434-.748zM6.5 1.5a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-2a.5.5 0 0 1 .5-.5zM8 5.466 9.757 8.5H6.243zM5.302 11.256a1.5 1.5 0 0 0 2.604 0L15.84 2.8a.5.5 0 0 0-.434-.748H10.5a.5.5 0 0 1-.5-.5v-2a.5.5 0 0 0-.5-.5h-2a.5.5 0 0 0-.5.5v2a.5.5 0 0 1-.5.5H.694a.5.5 0 0 0-.434.748zm.5-2a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-2a.5.5 0 0 1 .5-.5z"></svg>
+</div>
+<h4 class="mt-6 text-xl font-semibold leading-7 text-white">Sustainable Practices</h4>
+<p class="text-ivory/80">Eco-conscious packaging and responsible sourcing.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 sm:py-24">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-3xl mx-auto">
+<h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">Ready to Transform Your Skin?</h2>
+<p class="text-lg text-ivory/90 mb-8">
+                Explore our full range of skincare solutions and start your journey to radiant, healthy skin today.
+              </p>
+<button class="bg-[var(--gold-accent)] text-black font-bold py-3 px-8 rounded-full hover:bg-yellow-500 transition-colors shadow-lg">
+                Shop Our Collection
+              </button>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-[#1b3124]">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8 mb-8">
+<div class="col-span-2 md:col-span-4 lg:col-span-2">
+<a class="flex items-center gap-3 mb-4" href="#">
+<div class="w-8 h-8 text-[var(--gold-accent)]">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h1 class="text-xl font-bold tracking-tight text-white">E&amp;T Skincare</h1>
+</a>
+<p class="text-sm text-ivory/80">Luxury skincare meets natural solutions.</p>
+</div>
+<div>
+<h3 class="font-semibold text-white mb-4">Shop</h3>
+<ul class="space-y-2">
+<li><a class="text-sm text-ivory/80 hover:text-[var(--gold-accent)] transition-colors" href="#">Serums</a></li>
+<li><a class="text-sm text-ivory/80 hover:text-[var(--gold-accent)] transition-colors" href="#">Moisturizers</a></li>
+<li><a class="text-sm text-ivory/80 hover:text-[var(--gold-accent)] transition-colors" href="#">Masks</a></li>
+<li><a class="text-sm text-ivory/80 hover:text-[var(--gold-accent)] transition-colors" href="#">Cleansers</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-semibold text-white mb-4">About</h3>
+<ul class="space-y-2">
+<li><a class="text-sm text-ivory/80 hover:text-[var(--gold-accent)] transition-colors" href="#">Our Story</a></li>
+<li><a class="text-sm text-ivory/80 hover:text-[var(--gold-accent)] transition-colors" href="#">Skin Quiz</a></li>
+<li><a class="text-sm text-ivory/80 hover:text-[var(--gold-accent)] transition-colors" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-semibold text-white mb-4">Support</h3>
+<ul class="space-y-2">
+<li><a class="text-sm text-ivory/80 hover:text-[var(--gold-accent)] transition-colors" href="#">FAQ</a></li>
+<li><a class="text-sm text-ivory/80 hover:text-[var(--gold-accent)] transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-sm text-ivory/80 hover:text-[var(--gold-accent)] transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-semibold text-white mb-4">Follow Us</h3>
+<div class="flex gap-4">
+<a class="text-ivory/80 hover:text-[var(--gold-accent)] transition-colors" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"></path>
+</svg>
+</a>
+<a class="text-ivory/80 hover:text-[var(--gold-accent)] transition-colors" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z"></path>
+</svg>
+</a>
+<a class="text-ivory/80 hover:text-[var(--gold-accent)] transition-colors" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M247.39,68.94A8,8,0,0,0,240,64H209.57A48.66,48.66,0,0,0,168.1,40a46.91,46.91,0,0,0-33.75,13.7A47.9,47.9,0,0,0,120,88v6.09C79.74,83.47,46.81,50.72,46.46,50.37a8,8,0,0,0-13.65,4.92c-4.31,47.79,9.57,79.77,22,98.18a110.93,110.93,0,0,0,21.88,24.2c-15.23,17.53-39.21,26.74-39.47,26.84a8,8,0,0,0-3.85,11.93c.75,1.12,3.75,5.05,11.08,8.72C53.51,229.7,65.48,232,80,232c70.67,0,129.72-54.42,135.75-124.44l29.91-29.9A8,8,0,0,0,247.39,68.94Zm-45,29.41a8,8,0,0,0-2.32,5.14C196,166.58,143.28,216,80,216c-10.56,0-18-1.4-23.22-3.08,11.51-6.25,27.56-17,37.88-32.48A8,8,0,0,0,92,169.08c-.47-.27-43.91-26.34-44-96,16,13,45.25,33.17,78.67,38.79A8,8,0,0,0,136,104V88a32,32,0,0,1,9.6-22.92A30.94,30.94,0,0,1,167.9,56c12.66.16,24.49,7.88,29.44,19.21A8,8,0,0,0,204.67,80h16Z"></path>
+</svg>
+</a>
+</div>
+</div>
+<div class="border-t border-gray-700 pt-8 text-center text-sm text-ivory/80">
+<p>© 2024 E&amp;T Skincare. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</div>
+
+<script src="script.js"></script>
+</body></html>

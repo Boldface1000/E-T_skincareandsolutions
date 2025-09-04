@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Spline+Sans%3Awght%40400%3B500%3B700" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>E&amp;T Skincare - Shopping Cart</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-50: #f0fdf4;
+        --primary-100: #dcfce7;
+        --primary-200: #bbf7d0;
+        --primary-300: #86efac;
+        --primary-400: #4ade80;
+        --primary-500: #22c55e;
+        --primary-600: #16a34a;
+        --primary-700: #15803d;
+        --primary-800: #166534;
+        --primary-900: #14532d;
+        --primary-950: #052e16;
+        --secondary-50: #f8fafc;
+        --secondary-100: #f1f5f9;
+        --secondary-200: #e2e8f0;
+        --secondary-300: #cbd5e1;
+        --secondary-400: #94a3b8;
+        --secondary-500: #64748b;
+        --secondary-600: #475569;
+        --secondary-700: #334155;
+        --secondary-800: #1e293b;
+        --secondary-900: #0f172a;
+        --secondary-950: #020617;
+      }
+    </style>
+</head>
+<body class="bg-secondary-50 text-secondary-800" style='font-family: "Spline Sans", "Noto Sans", sans-serif;'>
+<div class="relative flex size-full min-h-screen flex-col overflow-x-hidden">
+<header class="sticky top-0 z-10 bg-white/80 backdrop-blur-md">
+<div class="container mx-auto flex items-center justify-between whitespace-nowrap border-b border-solid border-secondary-200 px-4 sm:px-6 lg:px-8 py-3">
+<div class="flex items-center gap-4">
+<div class="size-8 text-primary-500">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h1 class="text-secondary-900 text-xl font-bold tracking-tighter">E&amp;T Skincare</h1>
+</div>
+<nav class="hidden lg:flex items-center gap-8">
+<a class="text-secondary-600 hover:text-primary-500 text-sm font-medium transition-colors" href="index.html">Home</a>
+<a class="text-secondary-600 hover:text-primary-500 text-sm font-medium transition-colors" href="shop.html">Shop</a>
+<a class="text-secondary-600 hover:text-primary-500 text-sm font-medium transition-colors" href="learn.html">Learn</a>
+<a class="text-secondary-600 hover:text-primary-500 text-sm font-medium transition-colors" href="about.html">About</a>
+<a class="text-secondary-600 hover:text-primary-500 text-sm font-medium transition-colors" href="contact.html">Contact</a>
+</nav>
+<div class="flex items-center gap-2">
+<button class="hidden md:flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-secondary-100 text-secondary-700 hover:bg-secondary-200 text-sm font-bold leading-normal tracking-wide transition-colors">
+<span class="truncate">Log in</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-secondary-100 text-secondary-600 hover:bg-secondary-200 hover:text-secondary-800 transition-colors" onclick="location.href='product.html?search=true'">
+<span class="material-symbols-outlined text-xl">search</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-primary-500 text-white transition-colors" onclick="location.href='cart.html'">
+<span class="material-symbols-outlined text-xl">shopping_bag</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+<div class="max-w-4xl mx-auto">
+<div class="mb-8">
+<nav class="flex items-center text-sm font-medium text-secondary-500">
+<a class="hover:text-primary-500 transition-colors" href="#">Shop</a>
+<span class="mx-2">/</span>
+<span class="text-secondary-700">Cart</span>
+</nav>
+<h2 class="text-secondary-900 text-4xl font-bold tracking-tighter mt-2">Your Cart</h2>
+</div>
+<div class="bg-white rounded-lg shadow-sm">
+<div class="divide-y divide-secondary-200">
+<div class="p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-md size-20 flex-shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA6i2GHJHFODNX40EifI5BTEd9RPIoZqdoDOCoA_ZCCFwK64Q3oXCPqpQbPk2csR2sH4XX7KnyCj2zJV_yLE_mDj5gRz_IPYQRubu9VcxeooVN1gHYyNXnVoIGGuVs-10OYjPdnIaQjh7UJsVla8LbUQOLhAysvh58YgDu88hOlbAFp44i5SJneo__5mUdZScxMdaO2uvrm4ACy0jn6QH5uK24xvc-jMDZC29PdZ5OKDnZaOR4kJlkPVawyxLAd1nWxZZgzZ65kZc8");'></div>
+<div>
+<p class="text-secondary-800 text-lg font-medium">Hydrating Serum</p>
+<p class="text-primary-600 text-base font-semibold mt-1">$45.00</p>
+</div>
+</div>
+<div class="flex items-center justify-between w-full sm:w-auto gap-4">
+<div class="flex items-center gap-2">
+<button class="flex h-8 w-8 items-center justify-center rounded-full bg-secondary-100 hover:bg-secondary-200 text-secondary-600 cursor-pointer transition-colors">-</button>
+<input class="text-base font-medium w-10 p-0 text-center bg-transparent focus:outline-none focus:ring-0 border-none [appearance:textfield] [&amp;::-webkit-inner-spin-button]:appearance-none [&amp;::-webkit-outer-spin-button]:appearance-none" type="number" value="1"/>
+<button class="flex h-8 w-8 items-center justify-center rounded-full bg-secondary-100 hover:bg-secondary-200 text-secondary-600 cursor-pointer transition-colors">+</button>
+</div>
+<button class="text-secondary-500 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+<div class="p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-md size-20 flex-shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA61cER3sTHvAYJBjBDOb8XSbPOr8-f_mB5jI0spcyEyVoJ3N7_uRo86-X9DT93KCfP5MD6uq4Td9Z6gIeFtuD9C3ChZjwd357WqoL4-v87GPIZS9_pcq3NQmE6dvEYF_l5alhwmrxJAr7Vm-NDJdc0mnT6CpJ7YwDjjUb6YpnoRPUPkdvAGki7tj4lux75Hunwa561j-v5rt4bhoXhV5-MgEgZdOyaVNyk1VFn3sEzwW9fKVSVKo1OZcxZgeYwdgGRWFEpeVpyOD0");'></div>
+<div>
+<p class="text-secondary-800 text-lg font-medium">Gentle Cleanser</p>
+<p class="text-primary-600 text-base font-semibold mt-1">$35.00</p>
+</div>
+</div>
+<div class="flex items-center justify-between w-full sm:w-auto gap-4">
+<div class="flex items-center gap-2">
+<button class="flex h-8 w-8 items-center justify-center rounded-full bg-secondary-100 hover:bg-secondary-200 text-secondary-600 cursor-pointer transition-colors">-</button>
+<input class="text-base font-medium w-10 p-0 text-center bg-transparent focus:outline-none focus:ring-0 border-none [appearance:textfield] [&amp;::-webkit-inner-spin-button]:appearance-none [&amp;::-webkit-outer-spin-button]:appearance-none" type="number" value="1"/>
+<button class="flex h-8 w-8 items-center justify-center rounded-full bg-secondary-100 hover:bg-secondary-200 text-secondary-600 cursor-pointer transition-colors">+</button>
+</div>
+<button class="text-secondary-500 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+<div class="p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-md size-20 flex-shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCxsMDKJrlox3MEljKf9oOoE51z72YjD94O3NMhJ6_CTopF9tFyLrAtiMHSyyW4zrAn35efQP85Dpi8kkGrodGc5pCwArQIQ7EzNBy53dqs-Kxgg0jLo52b5Ed92QND_AxqsJ9AD9jYKnHWo1Hk925pWAIRtjD-AR2qrMGtRNcgnre_XbIRNvQ-R5Y4Etm7bB1zAFz9ioL4jNwc9pzU0qNNdy9PiaMktTZv4M4z5cJlyXP_lnUbNSzHXvQ-2I14G5yfl6k9pSv9Z0Y");'></div>
+<div>
+<p class="text-secondary-800 text-lg font-medium">Moisturizing Cream</p>
+<p class="text-primary-600 text-base font-semibold mt-1">$60.00</p>
+</div>
+</div>
+<div class="flex items-center justify-between w-full sm:w-auto gap-4">
+<div class="flex items-center gap-2">
+<button class="flex h-8 w-8 items-center justify-center rounded-full bg-secondary-100 hover:bg-secondary-200 text-secondary-600 cursor-pointer transition-colors">-</button>
+<input class="text-base font-medium w-10 p-0 text-center bg-transparent focus:outline-none focus:ring-0 border-none [appearance:textfield] [&amp;::-webkit-inner-spin-button]:appearance-none [&amp;::-webkit-outer-spin-button]:appearance-none" type="number" value="1"/>
+<button class="flex h-8 w-8 items-center justify-center rounded-full bg-secondary-100 hover:bg-secondary-200 text-secondary-600 cursor-pointer transition-colors">+</button>
+</div>
+<button class="text-secondary-500 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+</div>
+<div class="p-6 bg-secondary-50 rounded-b-lg">
+<div class="flex justify-between items-center mb-4">
+<p class="text-secondary-600 text-lg">Subtotal</p>
+<p class="text-secondary-900 text-2xl font-bold">$140.00</p>
+</div>
+<p class="text-secondary-500 text-sm mb-6 text-right">Taxes and shipping calculated at checkout.</p>
+<button class="w-full flex items-center justify-center gap-2 rounded-lg h-12 px-6 bg-primary-500 text-white text-base font-bold tracking-wide shadow-lg shadow-primary-500/30 hover:bg-primary-600 transition-all transform hover:scale-[1.02]">
+<span>Proceed to Checkout</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<div class="flex items-center justify-center gap-2 mt-6 text-secondary-500">
+<span class="material-symbols-outlined text-xl">lock</span>
+<p class="text-sm font-medium">Secure Checkout Guaranteed</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

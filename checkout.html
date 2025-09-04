@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Spline+Sans%3Awght%40400%3B500%3B700" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<title>E&amp;T Skincare and Solutions - Checkout</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+:root {
+  --checkbox-tick-svg: url('data:image/svg+xml,%3csvg viewBox=%270 0 16 16%27 fill=%27rgb(18,33,24)%27 xmlns=%27http://www.w3.org/2000/svg%27%3e%3cpath d=%27M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z%27/%3e%3c/svg%3e');
+  --radio-dot-svg: url('data:image/svg+xml,%3csvg viewBox=%270 0 16 16%27 fill=%27rgb(56,224,123)%27 xmlns=%27http://www.w3.org/2000/svg%27%3e%3ccircle cx=%278%27 cy=%278%27 r=%273%27/%3e%3c/svg%3e');
+  --select-button-svg: url('data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2724px%27 height=%2724px%27 fill=%27rgb(150,197,169)%27 viewBox=%270 0 256 256%27%3e%3cpath d=%27M181.66,170.34a8,8,0,0,1,0,11.32l-48,48a8,8,0,0,1-11.32,0l-48-48a8,8,0,0,1,11.32-11.32L128,212.69l42.34-42.35A8,8,0,0,1,181.66,170.34Zm-96-84.68L128,43.31l42.34,42.35a8,8,0,0,0,11.32-11.32l-48-48a8,8,0,0,0-11.32,0l-48,48A8,8,0,0,0,85.66,85.66Z%27%3e%3c/path%3e%3c/svg%3e');
+}
+</style>
+</head>
+<body class="bg-[#122118]">
+<div class="relative flex size-full min-h-screen flex-col text-white dark group/design-root overflow-x-hidden" style="font-family: 'Spline Sans', 'Noto Sans', sans-serif;">
+<div class="flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#264532] px-10 py-4">
+<div class="flex items-center gap-4 text-white">
+<div class="size-6">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h1 class="text-white text-xl font-bold leading-tight tracking-[-0.015em]">E&amp;T Skincare and Solutions</h1>
+</div>
+<nav class="flex items-center gap-8">
+<a class="text-white/80 hover:text-white text-base font-medium" href="index.html">Home</a>
+<a class="text-white/80 hover:text-white text-base font-medium" href="shop.html">Shop</a>
+<a class="text-white/80 hover:text-white text-base font-medium" href="learn.html">Learn</a>
+<a class="text-white/80 hover:text-white text-base font-medium" href="contact.html">Support</a>
+<button class="flex items-center gap-2 rounded-full h-10 px-4 bg-[#264532] text-white text-base font-bold tracking-[0.015em]" onclick="location.href='cart.html'">
+<span class="material-symbols-outlined"> shopping_bag </span>
+<span class="truncate">Cart (1)</span>
+</button>
+</nav>
+</header>
+<main class="grid grid-cols-1 lg:grid-cols-2 gap-16 px-8 md:px-16 lg:px-24 py-12">
+<div class="flex flex-col">
+<div class="flex items-center gap-2 text-sm text-[#96c5a9] mb-8">
+<a class="hover:text-white" href="#">Cart</a>
+<span class="material-symbols-outlined text-base">chevron_right</span>
+<span class="text-white font-medium">Checkout</span>
+</div>
+<div class="space-y-8">
+<section>
+<h2 class="text-2xl font-bold mb-6">Shipping Information</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="col-span-1">
+<label class="block text-sm font-medium text-white/80 mb-2" for="first-name">First name</label>
+<input class="form-input w-full rounded-xl text-white bg-[#1b3124] border-2 border-[#366348] focus:border-[#38e07b] focus:ring-0 h-12 px-4" id="first-name" type="text"/>
+</div>
+<div class="col-span-1">
+<label class="block text-sm font-medium text-white/80 mb-2" for="last-name">Last name</label>
+<input class="form-input w-full rounded-xl text-white bg-[#1b3124] border-2 border-[#366348] focus:border-[#38e07b] focus:ring-0 h-12 px-4" id="last-name" type="text"/>
+</div>
+<div class="col-span-2">
+<label class="block text-sm font-medium text-white/80 mb-2" for="address">Address</label>
+<input class="form-input w-full rounded-xl text-white bg-[#1b3124] border-2 border-[#366348] focus:border-[#38e07b] focus:ring-0 h-12 px-4" id="address" type="text"/>
+</div>
+<div class="col-span-2">
+<label class="block text-sm font-medium text-white/80 mb-2" for="apartment">Apartment, suite, etc. (optional)</label>
+<input class="form-input w-full rounded-xl text-white bg-[#1b3124] border-2 border-[#366348] focus:border-[#38e07b] focus:ring-0 h-12 px-4" id="apartment" type="text"/>
+</div>
+<div class="col-span-1">
+<label class="block text-sm font-medium text-white/80 mb-2" for="city">City</label>
+<input class="form-input w-full rounded-xl text-white bg-[#1b3124] border-2 border-[#366348] focus:border-[#38e07b] focus:ring-0 h-12 px-4" id="city" type="text"/>
+</div>
+<div class="col-span-1">
+<label class="block text-sm font-medium text-white/80 mb-2" for="postal-code">Postal code</label>
+<input class="form-input w-full rounded-xl text-white bg-[#1b3124] border-2 border-[#366348] focus:border-[#38e07b] focus:ring-0 h-12 px-4" id="postal-code" type="text"/>
+</div>
+<div class="col-span-2">
+<label class="block text-sm font-medium text-white/80 mb-2" for="country">Country</label>
+<select class="form-select w-full rounded-xl text-white bg-[#1b3124] border-2 border-[#366348] focus:border-[#38e07b] focus:ring-0 h-12 px-4 bg-[image:--select-button-svg]" id="country">
+<option>United States</option>
+<option>Canada</option>
+<option>United Kingdom</option>
+</select>
+</div>
+</div>
+<div class="mt-6">
+<label class="flex items-center gap-x-3">
+<input class="h-5 w-5 rounded border-[#366348] border-2 bg-transparent text-[#38e07b] checked:bg-[#38e07b] checked:border-[#38e07b] checked:bg-[image:--checkbox-tick-svg] focus:ring-0 focus:ring-offset-0 focus:border-[#366348] focus:outline-none" type="checkbox"/>
+<span class="text-sm text-white/80">Save this information for next time</span>
+</label>
+</div>
+</section>
+<section>
+<h2 class="text-2xl font-bold mb-6">Payment</h2>
+<div class="space-y-4 mb-6">
+<label class="flex items-center gap-4 rounded-xl border-2 border-[#366348] p-4 has-[:checked]:border-[#38e07b] has-[:checked]:bg-[#1b3124] cursor-pointer">
+<input checked="" class="h-5 w-5 border-2 border-[#366348] bg-transparent text-transparent checked:border-[#38e07b] checked:bg-[image:--radio-dot-svg] focus:outline-none focus:ring-0 focus:ring-offset-0" name="payment-method" type="radio" value="credit-card"/>
+<span class="text-base font-medium text-white">Credit card</span>
+</label>
+<label class="flex items-center gap-4 rounded-xl border-2 border-[#366348] p-4 has-[:checked]:border-[#38e07b] has-[:checked]:bg-[#1b3124] cursor-pointer">
+<input class="h-5 w-5 border-2 border-[#366348] bg-transparent text-transparent checked:border-[#38e07b] checked:bg-[image:--radio-dot-svg] focus:outline-none focus:ring-0 focus:ring-offset-0" name="payment-method" type="radio" value="paypal"/>
+<span class="text-base font-medium text-white">PayPal</span>
+</label>
+</div>
+<div class="grid grid-cols-1 gap-6">
+<div class="col-span-1">
+<label class="block text-sm font-medium text-white/80 mb-2" for="card-number">Card number</label>
+<input class="form-input w-full rounded-xl text-white bg-[#1b3124] border-2 border-[#366348] focus:border-[#38e07b] focus:ring-0 h-12 px-4" id="card-number" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-6">
+<div class="col-span-1">
+<label class="block text-sm font-medium text-white/80 mb-2" for="expiration-date">Expiration date (MM/YY)</label>
+<input class="form-input w-full rounded-xl text-white bg-[#1b3124] border-2 border-[#366348] focus:border-[#38e07b] focus:ring-0 h-12 px-4" id="expiration-date" type="text"/>
+</div>
+<div class="col-span-1">
+<label class="block text-sm font-medium text-white/80 mb-2" for="security-code">Security code</label>
+<input class="form-input w-full rounded-xl text-white bg-[#1b3124] border-2 border-[#366348] focus:border-[#38e07b] focus:ring-0 h-12 px-4" id="security-code" type="text"/>
+</div>
+</div>
+<div class="col-span-1">
+<label class="block text-sm font-medium text-white/80 mb-2" for="name-on-card">Name on card</label>
+<input class="form-input w-full rounded-xl text-white bg-[#1b3124] border-2 border-[#366348] focus:border-[#38e07b] focus:ring-0 h-12 px-4" id="name-on-card" type="text"/>
+</div>
+</div>
+</section>
+</div>
+</div>
+<div class="lg:sticky lg:top-12 h-fit rounded-2xl bg-[#1b3124] p-8">
+<h2 class="text-2xl font-bold mb-6">Order Summary</h2>
+<div class="space-y-4">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-16" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDGVHSX-SMdytCRbp9mCmbibdyXJcTZiPnDqQ7h6FIOVjnMIQQioY6oisEYjAumP8yh3pYkNaCXiMbqwv7s_Bafv6wqsbu1vaIVVH3PPTPYeusDNAEkbxRCcrFalg9GdiDxjWhVvnvK2w2-5jNwjJLyzzEIzzWrMOSwEZpVN5E2S7J3oeCIhdeAnFXsGf6hY_0iyzrQBkhsTUhZ9XtKPJEQiUnCtZhbeuJUK4vpsuSmQyv7PT44WZROkjycpMSnUUonD-fegMz9M6g");'></div>
+<div class="flex-grow">
+<p class="text-white font-medium">E&amp;T Hydrating Serum</p>
+<p class="text-[#96c5a9] text-sm">1 item</p>
+</div>
+<p class="text-white font-medium">$49.00</p>
+</div>
+</div>
+<div class="border-t border-[#366348] my-6"></div>
+<div class="space-y-3 text-sm">
+<div class="flex justify-between">
+<p class="text-[#96c5a9]">Subtotal</p>
+<p class="text-white">$49.00</p>
+</div>
+<div class="flex justify-between">
+<p class="text-[#96c5a9]">Shipping</p>
+<p class="text-white">Free</p>
+</div>
+<div class="flex justify-between">
+<p class="text-[#96c5a9]">Taxes</p>
+<p class="text-white">$4.00</p>
+</div>
+</div>
+<div class="border-t border-[#366348] my-6"></div>
+<div class="flex justify-between items-center text-lg font-bold">
+<p>Total</p>
+<p>$53.00</p>
+</div>
+<button class="flex w-full items-center justify-center rounded-full h-12 px-6 mt-8 bg-[#38e07b] text-[#122118] text-base font-bold tracking-wide hover:bg-opacity-90 transition-colors">
+<span>Complete Order</span>
+</button>
+<div class="flex items-center justify-center gap-2 mt-4 text-sm text-[#96c5a9]">
+<span class="material-symbols-outlined text-base">lock</span>
+<span>Secure checkout</span>
+<span class="text-[#366348]">·</span>
+<span>30-day return policy</span>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>
